@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accentHover: var(--accentHover);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  --accent: #C5A059; /* Modern Sophisticated Gold */
+  --accentHover: #A3803F;
+}
+
+[data-theme='dark'] {
+  --background: #0a0a0a;
+  --foreground: #f0f0f0;
+  --accent: #D4AF37; /* Slightly brighter modern gold for dark mode */
+  --accentHover: #C5A059;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom Utilities for GSAP / Layout */
+.section-padding {
+  padding: 5rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding: 8rem 3rem;
+  }
+}
